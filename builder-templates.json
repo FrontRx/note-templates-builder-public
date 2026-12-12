@@ -6683,7 +6683,7 @@
     ],
     "format": "scribe",
     "title_en": "Cardiology Consult Note",
-    "title_fr": "Cardiology Consult Note",
+    "title_fr": "Consultation de cardiologie",
     "sections": [
       {
         "en": "Reason for Referral",
@@ -6843,7 +6843,7 @@
     ],
     "format": "scribe",
     "title_en": "Global Soap Consult Note",
-    "title_fr": "Global Soap Consult Note",
+    "title_fr": "Note de consultation SOAP générale",
     "sections": [
       {
         "en": "Subjective",
@@ -7051,7 +7051,7 @@
     ],
     "format": "scribe",
     "title_en": "Global Problem Oriented Note",
-    "title_fr": "Global Problem Oriented Note",
+    "title_fr": "Note générale par problème",
     "sections": [
       {
         "en": "Subjective",
@@ -7223,7 +7223,7 @@
     ],
     "format": "scribe",
     "title_en": "Global Progress Note",
-    "title_fr": "Global Progress Note",
+    "title_fr": "Note d’évolution générale",
     "sections": [
       {
         "en": "Reason for Visit",
@@ -7359,7 +7359,7 @@
     ],
     "format": "scribe",
     "title_en": "Global Test Result",
-    "title_fr": "Global Test Result",
+    "title_fr": "Résultats d’examens généraux",
     "sections": [
       {
         "en": "Test Result",
@@ -7387,7 +7387,7 @@
     ],
     "format": "scribe",
     "title_en": "Operative Note",
-    "title_fr": "Operative Note",
+    "title_fr": "Compte rendu opératoire",
     "sections": [
       {
         "en": "Pre-operative Diagnosis",
@@ -7647,7 +7647,7 @@
     ],
     "format": "scribe",
     "title_en": "Test Template",
-    "title_fr": "Test Template",
+    "title_fr": "Modèle de test",
     "sections": [
       {
         "en": "Reason for Admission",
